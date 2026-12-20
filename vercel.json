@@ -1,7 +1,5 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "public",
   "trailingSlash": true,
@@ -10,8 +8,7 @@
     { "source": "/portfolio/", "destination": "/services/", "permanent": true },
     { "source": "/:path*", "has": [{ "type": "host", "value": "instagram.obsoradigital.com" }], "destination": "https://www.instagram.com/obsoradigital", "permanent": false },
     { "source": "/:path*", "has": [{ "type": "host", "value": "youtube.obsoradigital.com" }], "destination": "https://www.youtube.com/@ObsoraDigital", "permanent": false },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook.obsoradigital.com" }], "destination": "https://www.facebook.com/profile.php?id=61593095880288", "permanent": false },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.obsoradigital.com" }], "destination": "https://obsoradigital.com/:path*", "permanent": true }
+    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook.obsoradigital.com" }], "destination": "https://www.facebook.com/profile.php?id=61593095880288", "permanent": false }
   ],
   "headers": [
     {
