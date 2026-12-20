@@ -6,9 +6,9 @@
   "redirects": [
     { "source": "/contact/", "destination": "/#contact", "permanent": true },
     { "source": "/portfolio/", "destination": "/services/", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "instagram.obsoradigital.com" }], "destination": "https://www.instagram.com/obsoradigital", "permanent": false },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "youtube.obsoradigital.com" }], "destination": "https://www.youtube.com/@ObsoraDigital", "permanent": false },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook.obsoradigital.com" }], "destination": "https://www.facebook.com/profile.php?id=61593095880288", "permanent": false }
+        { "source": "/(.*)", "has": [{ "type": "host", "value": "instagram.obsoradigital.com" }], "destination": "https://www.instagram.com/obsoradigital", "statusCode": 302 },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "youtube.obsoradigital.com" }], "destination": "https://www.youtube.com/@ObsoraDigital", "statusCode": 302 },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "facebook.obsoradigital.com" }], "destination": "https://www.facebook.com/profile.php?id=61593095880288", "statusCode": 302 }
   ],
   "headers": [
     {
