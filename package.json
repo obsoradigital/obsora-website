@@ -1,0 +1,13 @@
+{
+  "name": "obsora-digital",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 --directory public",
+    "stamp": "node scripts/stamp-assets.mjs",
+    "build": "node scripts/build.mjs && node scripts/stamp-assets.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

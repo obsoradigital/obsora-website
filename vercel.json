@@ -1,0 +1,31 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/contact/", "destination": "/#contact", "permanent": true },
+    { "source": "/portfolio/", "destination": "/services/", "permanent": true },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "instagram.obsoradigital.com" }], "destination": "https://www.instagram.com/obsoradigital", "permanent": false },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "youtube.obsoradigital.com" }], "destination": "https://www.youtube.com/@ObsoraDigital", "permanent": false },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "facebook.obsoradigital.com" }], "destination": "https://www.facebook.com/profile.php?id=61593095880288", "permanent": false },
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.obsoradigital.com" }], "destination": "https://obsoradigital.com/:path*", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}
